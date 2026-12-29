@@ -8,7 +8,7 @@ Random r = new Random();
 //IntPtr hWnd = WindowsLib.FindWindow("CrypticWindow", targetWindowTitle);
 var windows = WindowsLib.FindWindowsWithTitle(targetWindowTitle);
 
-int[] timers = { 5,5, 5, 30 };
+int[] timers = { 5, 5, 5, 30 };
 int[] waits = { 0, 0, 0, 0};
 const int numKeys = 2;
 

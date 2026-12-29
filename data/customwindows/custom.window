@@ -1,0 +1,12 @@
+
+Window Functions 0.7423 0 182 208
+	Button WColor "windowcolor 120 125 130 240"
+	Button Chat chatload
+	Button WDW wdwload
+	Button Options optionload
+	Button keys bindload
+	Open 1
+End
+
+
+

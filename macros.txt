@@ -1,0 +1,43 @@
+macro_image "dayjob_loot" "Zone Settings" "wdw_load_file wdw.txt$$lod_bias 20.0$$vis_scale 20.0$$listen_range 100$$speak_range 100"
+macro_image "dayjob_aoeblind" "Zoom Out" "cam_dist 120"
+macro_image "dayjob_thickskin" "Zoom In" "camdist 25"
+macro_image "dayjob_blackmarketteleport" "Auction House" "emote text$$auction_house$$window_toggle enhancements$$window_toggle salvage$$window_toggle recipe"
+macro_image "dayjob_xpboost" "XP Toggle" "option_toggle noxp"
+macro_image "veryrare_costume_power" "Costume 1" "cc_emote 0 ccinnerwill"
+macro_image "merit_costume_power" "Costume 2" "cc_emote 1 ccinnerwill"
+macro_image "deluxe_costume_power" "Costume 3" "cc_emote 2 ccinnerwill"
+macro_image "uncommon_costume_power" "Costume 4" "cc_emote 3 ccinnerwill"
+macro_image "rare_costume_power" "Costume 5" "cc_emote 4 ccinnerwill"
+macro_image "ultra_costume_power" "Costume 6" "cc_emote 5 ccinnerwill"
+
+// Costumes
+macro_image "veryrare_costume_power" "Costume 1" "cc_emote 0 ccinnerwill"
+macro_image "merit_costume_power" "Costume 2" "cc_emote 1 ccinnerwill"
+macro_image "deluxe_costume_power" "Costume 3" "cc_emote 2 ccinnerwill"
+macro_image "uncommon_costume_power" "Costume 4" "cc_emote 3 ccinnerwill"
+macro_image "rare_costume_power" "Costume 5" "cc_emote 4 ccinnerwill"
+macro_image "ultra_costume_power" "Costume 6" "cc_emote 5 ccinnerwill"
+
+//chat channels
+macro_image "inherentbase_torment" "Local" "chat_set l$$start_chat"
+macro_image "inherentbase_fury" "Team Chat" "chat_set t$$start_chat"
+macro_image "inherentbase_anger" "Broadcast" "chat_set b$$start_chat"
+macro_image "inherentbase_iron" "General" "chat_set a$$tab_select General$$start_chat"
+macro_image "dayjob_wentworthsteleport" "BoTW" "chat_set "Best of the Worst"$$tab_select "Best of The Worst"$$start_chat"
+
+macro_image "Teleportation_LongRangeTeleport" "Teleport: Cosmic Platform" "enterbasefrompasscode COSMICTRANSPORT-6608"
+
+
+// lock/unlock power move
+macro_image "hero_penelopeyin_psioniccrush" "Lock Powers" "option_set disabledrag 1$$option_set locktraynumbers 1"
+macro_image "hero_penelopeyin_impenetrablemind" "Unlock Powers" "option_set disabledrag 0$$option_set locktraynumbers 0"
+
+
+
+/bind_load_file z:\Applications\COH\binds\Macros.txt
+
+
+
+
+
+macro_image => $$macro_image

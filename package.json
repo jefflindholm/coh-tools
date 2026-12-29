@@ -1,0 +1,13 @@
+{
+  "name": "coh",
+  "version": "1.0.0",
+  "description": "",
+  "main": "alpha.js",
+  "scripts": {
+    "get": "node copyPlayerslot.js get",
+    "send": "node copyPlayerslot.js send"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

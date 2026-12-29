@@ -1,0 +1,3 @@
+CTRL+B "beginchat /send "Best of the Worst" "
+B "popmenu BadgeSetList"
+~ "powexec_location Cursor Teleport"
